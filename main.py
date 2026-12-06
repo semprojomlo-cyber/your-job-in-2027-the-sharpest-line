@@ -6,7 +6,7 @@ does to my job by 2027 into /output/entry.txt.
 
 import os
 
-TEXT = "By 2027, AI won't have taken my job — it will have multiplied it: I now manage a team of tireless chatbots, redo half their confident mistakes, and still get blamed for the other half."
+TEXT = "By 2027, AI still hasn't taken my job — it has promoted me to full-time babysitter of chatbots that work at light speed, hallucinate with total confidence, and leave me to sign for mistakes I never made."
 
 
 def save_entry() -> None:
