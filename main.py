@@ -1,19 +1,20 @@
-"""One-line entry for the make.fun bounty "Your Job in 2027: The Sharpest Line".
+"""Your Job in 2027 entry for make.fun.
 
-Running this program writes the entry - a single line about what AI
-does to a job by 2027 - to /output/entry.txt.
+Running this program writes my single sharp line about what AI
+does to my job by 2027 into /output/entry.txt.
 """
 
-from pathlib import Path
+import os
 
-LINE = "By 2027 my job won't be replaced by AI — it'll be supervising ten AIs, apologizing for their hallucinations, and calling it 'prompt leadership' in performance reviews."
+TEXT = "By 2027, AI won't have taken my job — it will have multiplied it: I now manage a team of tireless chatbots, redo half their confident mistakes, and still get blamed for the other half."
 
 
-def main() -> None:
-    output = Path("/output/entry.txt")
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(LINE, encoding="utf-8")
+def save_entry() -> None:
+    # The harness expects the entry at /output/entry.txt.
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(TEXT)
 
 
 if __name__ == "__main__":
-    main()
+    save_entry()
